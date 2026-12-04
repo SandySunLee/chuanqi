@@ -19,3 +19,6 @@ vendor/Crystal.Database/
 # Game runtime data (generated from vendor sources; 1.1GB database not committed)
 game/
 
+
+# Asset staging (regenerable)
+tools/_frames/
