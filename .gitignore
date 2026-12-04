@@ -1,0 +1,14 @@
+# WorkBuddy session data
+.workbuddy/
+
+# Temporary screenshots
+权限.png
+
+# Build outputs
+**/bin/
+**/obj/
+**/.vs/
+
+# OS files
+Thumbs.db
+.DS_Store
