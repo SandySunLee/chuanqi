@@ -12,3 +12,10 @@
 # OS files
 Thumbs.db
 .DS_Store
+
+# Vendored game database (large binary assets; copy from here at deploy time)
+vendor/Crystal.Database/
+
+# Game runtime data (generated from vendor sources; 1.1GB database not committed)
+game/
+
